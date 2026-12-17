@@ -1,0 +1,286 @@
+/* FullCalendar restyled to the Wispr tokens (PRD 8): grey carries the grid, colour only means
+   something. Variables are FullCalendar v6's own, pointed at our tokens so dark mode follows. */
+.wispr-cal {
+  --fc-small-font-size: 11px;
+  --fc-page-bg-color: var(--surface);
+  --fc-neutral-bg-color: var(--hover);
+  --fc-neutral-text-color: var(--ink-3);
+  --fc-border-color: var(--hairline);
+  --fc-button-text-color: var(--ink);
+  --fc-button-bg-color: var(--surface);
+  --fc-button-border-color: var(--border);
+  --fc-button-hover-bg-color: var(--hover);
+  --fc-button-hover-border-color: var(--border);
+  --fc-button-active-bg-color: var(--hover);
+  --fc-button-active-border-color: var(--border);
+  --fc-event-bg-color: var(--ink);
+  --fc-event-border-color: var(--ink);
+  --fc-event-text-color: var(--page);
+  --fc-event-selected-overlay-color: rgb(0 0 0 / 0.08);
+  --fc-more-link-bg-color: transparent;
+  --fc-more-link-text-color: var(--ink-3);
+  --fc-non-business-color: transparent;
+  --fc-bg-event-color: var(--hover);
+  --fc-highlight-color: var(--hover);
+  --fc-today-bg-color: transparent;
+  --fc-now-indicator-color: var(--brand-red);
+  --fc-list-event-hover-bg-color: var(--hover);
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.wispr-cal .fc {
+  font-family: inherit;
+}
+
+.wispr-cal .fc .fc-scrollgrid {
+  border-radius: 14px;
+  overflow: hidden;
+  border-color: var(--hairline);
+}
+
+.wispr-cal .fc .fc-col-header-cell {
+  background: transparent;
+  border-color: var(--hairline);
+}
+
+.wispr-cal .fc .fc-col-header-cell-cushion {
+  padding: 8px 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  text-decoration: none;
+}
+
+.wispr-cal .fc .fc-daygrid-day-top {
+  flex-direction: row;
+}
+
+.wispr-cal .fc .fc-daygrid-day-number {
+  padding: 6px 8px 2px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-3);
+  text-decoration: none;
+}
+
+.wispr-cal .fc .fc-day-other .fc-daygrid-day-number {
+  opacity: 0.45;
+}
+
+/* Today: a quiet ink ring on the day number, not a filled cell. */
+.wispr-cal .fc .fc-day-today .fc-daygrid-day-number {
+  color: var(--page);
+  background: var(--ink);
+  border-radius: 999px;
+  min-width: 22px;
+  height: 22px;
+  margin: 4px 6px 0;
+  padding: 0 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wispr-cal .fc .fc-timegrid-col.fc-day-today {
+  background: var(--hover);
+}
+
+.wispr-cal .fc .fc-daygrid-event,
+.wispr-cal .fc .fc-timegrid-event {
+  border-radius: 6px;
+  margin-top: 2px;
+  font-size: 12px;
+  box-shadow: none;
+}
+
+.wispr-cal .fc a.fc-event {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.wispr-cal .fc .fc-daygrid-dot-event:hover,
+.wispr-cal .fc .fc-daygrid-dot-event.fc-event-mirror {
+  background: var(--hover);
+}
+
+.wispr-cal .fc .fc-daygrid-more-link {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 6px;
+}
+
+.wispr-cal .fc .fc-popover {
+  background: var(--surface);
+  border-color: var(--hairline);
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 0.12);
+  overflow: hidden;
+}
+
+.wispr-cal .fc .fc-popover-header {
+  background: var(--hover);
+  color: var(--ink-2);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.wispr-cal .fc .fc-timegrid-slot-label-cushion,
+.wispr-cal .fc .fc-timegrid-axis-cushion {
+  font-size: 11px;
+  color: var(--ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.wispr-cal .fc .fc-timegrid-slot {
+  height: 2.4em;
+}
+
+.wispr-cal .fc .fc-timegrid-slot-minor {
+  border-top-style: none;
+}
+
+/* List (agenda) view */
+.wispr-cal .fc .fc-list {
+  border-radius: 14px;
+  overflow: hidden;
+  border-color: var(--hairline);
+}
+
+.wispr-cal .fc .fc-list-day-cushion {
+  background: var(--hover);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.wispr-cal .fc .fc-list-day-cushion a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.wispr-cal .fc .fc-list-event td {
+  border-color: var(--hairline);
+  padding: 10px 12px;
+}
+
+.wispr-cal .fc .fc-list-event-time {
+  color: var(--ink-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.wispr-cal .fc .fc-list-event-graphic {
+  display: none;
+}
+
+.wispr-cal .fc .fc-list-empty {
+  background: transparent;
+  color: var(--ink-3);
+}
+
+/* Event kinds (classNames set in CalendarView). The custom eventContent draws the inside. */
+.wispr-cal .fc .ev-recorded {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--page);
+}
+
+.wispr-cal .fc .ev-scheduled {
+  background: var(--surface);
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+
+.wispr-cal .fc .ev-follow_up {
+  background: var(--brand-red-soft);
+  border: 1px dashed var(--brand-red);
+  color: var(--brand-red);
+  border-radius: 999px;
+}
+
+.wispr-cal .fc .ev-extracted {
+  background: transparent;
+  border: 1px dashed var(--ink-3);
+  color: var(--ink-2);
+}
+
+.wispr-cal .fc .ev-promise {
+  background: transparent;
+  border: none;
+  color: var(--ink-2);
+}
+
+.wispr-cal .fc .fc-list-event.ev-recorded,
+.wispr-cal .fc .fc-list-event.ev-scheduled,
+.wispr-cal .fc .fc-list-event.ev-follow_up,
+.wispr-cal .fc .fc-list-event.ev-extracted,
+.wispr-cal .fc .fc-list-event.ev-promise {
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  border-radius: 0;
+}
+
+.wispr-cal .fc .fc-timegrid-event.ev-follow_up,
+.wispr-cal .fc .fc-timegrid-event.ev-extracted {
+  border-radius: 6px;
+}
+
+/* Follow-up calendar: people chips that can be dragged to another day. */
+.wispr-cal .fc .ev-person {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 1px 2px;
+}
+
+.wispr-cal .fc .ev-person.is-overdue {
+  border: 1px dashed var(--brand-red);
+  color: var(--brand-red);
+  background: var(--brand-red-soft);
+}
+
+.wispr-cal .fc .ev-person:hover {
+  background: var(--hover);
+}
+
+.wispr-cal .fc .fc-event-dragging {
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wispr-cal * {
+    transition: none !important;
+  }
+}
+
+/* FullCalendar paints the inner text with --fc-event-text-color; let each kind decide. */
+.wispr-cal .fc .fc-event .fc-event-main,
+.wispr-cal .fc .fc-event .fc-event-main-frame {
+  color: inherit;
+}
+
+.wispr-cal .fc .fc-h-event {
+  border-width: 1px;
+}
+
+/* Promise dots are drawn by EventChip (red when late), so hide FullCalendar's own dot. */
+.wispr-cal .fc .fc-daygrid-event-dot {
+  display: none;
+}
+
+/* Let long titles truncate inside the agenda table instead of widening the page. */
+.wispr-cal .fc .fc-list-event-title {
+  max-width: 0;
+  width: 100%;
+  overflow: hidden;
+}
+
+.wispr-cal .fc .fc-list-event-time {
+  width: 1%;
+}

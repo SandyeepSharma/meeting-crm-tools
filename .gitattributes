@@ -1,0 +1,5 @@
+# Shell scripts must keep LF endings, even when cloned on Windows with autocrlf (WSL, Git Bash).
+*.sh text eol=lf
+# PowerShell and batch files read either; CRLF keeps Notepad and old PowerShell happy.
+*.ps1 text eol=crlf
+*.cmd text eol=crlf

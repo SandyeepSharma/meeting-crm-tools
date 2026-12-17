@@ -1,0 +1,415 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter Variable", "Segoe UI", system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-hover: var(--hover);
+  --color-hairline: var(--hairline);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-accent-ink: var(--accent-ink);
+  --color-brand-red: var(--brand-red);
+  --color-brand-red-solid: var(--brand-red-solid);
+  --color-brand-red-soft: var(--brand-red-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-promise: var(--promise);
+  --shadow-soft: var(--shadow);
+  --shadow-lift: var(--lift);
+  --shadow-drawer: var(--drawer);
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: #ffffff;
+  --foreground: rgb(27 27 31);
+  --card: #ffffff;
+  --card-foreground: rgb(27 27 31);
+  --popover: #ffffff;
+  --popover-foreground: rgb(27 27 31);
+  --primary: rgb(27 27 31);
+  --primary-foreground: #ffffff;
+  --secondary: rgb(247 247 248);
+  --secondary-foreground: rgb(27 27 31);
+  --muted: rgb(247 247 248);
+  --muted-foreground: rgb(94 94 102);
+  --accent: rgb(247 247 248);
+  --accent-foreground: rgb(27 27 31);
+  --destructive: #b03a2a;
+  --border: rgb(228 228 231);
+  --input: rgb(228 228 231);
+  --ring: #334155;
+  --chart-1: #334155;
+  --chart-2: #3f7f5a;
+  --chart-3: #b7791f;
+  --chart-4: #b03a2a;
+  --chart-5: rgb(94 94 102);
+  --sidebar: rgb(250 250 251);
+  --sidebar-foreground: rgb(27 27 31);
+  --sidebar-primary: rgb(27 27 31);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgb(241 241 243);
+  --sidebar-accent-foreground: rgb(27 27 31);
+  --sidebar-border: rgb(236 236 238);
+  --sidebar-ring: #334155;
+  --avatar-0: oklch(0.85 0.08 240);
+  --avatar-1: oklch(0.88 0.1 340);
+  --avatar-2: oklch(0.85 0.07 180);
+  --avatar-3: oklch(0.9 0.09 40);
+  --avatar-4: oklch(0.87 0.08 300);
+  --avatar-5: oklch(0.85 0.08 150);
+  --avatar-6: oklch(0.87 0.08 200);
+  --avatar-7: oklch(0.88 0.09 10);
+  --avatar-8: oklch(0.92 0.08 80);
+  --avatar-9: oklch(0.86 0.09 270);
+  /* Wispr CRM tokens (Sandcastle rules, PRD 8.1). Grey carries the UI, colour means something. */
+  --page: #ffffff;
+  --surface: #ffffff;
+  --hover: rgb(247 247 248);
+  --hairline: rgb(236 236 238);
+  --ink: rgb(27 27 31);
+  --ink-2: rgb(69 69 76);
+  --ink-3: rgb(94 94 102);
+  --accent-ink: #334155;
+  --brand-red: #b03a2a;
+  --brand-red-solid: #c2412f;
+  --brand-red-soft: rgb(176 58 42 / 0.08);
+  --good: #3f7f5a;
+  --good-soft: rgb(63 127 90 / 0.09);
+  --warn: #b7791f;
+  --warn-soft: rgb(183 121 31 / 0.1);
+  --promise: #c2410c;
+  --shadow: 0 1px 2px rgb(16 16 20 / 0.04), 0 1px 1px rgb(16 16 20 / 0.03);
+  --lift: 0 6px 24px -8px rgb(16 16 20 / 0.14), 0 2px 6px rgb(16 16 20 / 0.05);
+  --drawer: -12px 0 40px -12px rgb(16 16 20 / 0.18);
+}
+
+.dark {
+  --background: rgb(12 12 15);
+  --foreground: rgb(232 232 238);
+  --card: rgb(19 19 24);
+  --card-foreground: rgb(232 232 238);
+  --popover: rgb(19 19 24);
+  --popover-foreground: rgb(232 232 238);
+  --primary: rgb(232 232 238);
+  --primary-foreground: rgb(12 12 15);
+  --secondary: rgb(23 23 29);
+  --secondary-foreground: rgb(232 232 238);
+  --muted: rgb(23 23 29);
+  --muted-foreground: rgb(154 154 166);
+  --accent: rgb(23 23 29);
+  --accent-foreground: rgb(232 232 238);
+  --destructive: #f0705c;
+  --border: rgb(38 38 46);
+  --input: rgb(38 38 46);
+  --ring: #94a7c4;
+  --chart-1: #94a7c4;
+  --chart-2: #5fb387;
+  --chart-3: #e0a64a;
+  --chart-4: #f0705c;
+  --chart-5: rgb(154 154 166);
+  --sidebar: rgb(15 15 19);
+  --sidebar-foreground: rgb(232 232 238);
+  --sidebar-primary: rgb(232 232 238);
+  --sidebar-primary-foreground: rgb(12 12 15);
+  --sidebar-accent: rgb(23 23 29);
+  --sidebar-accent-foreground: rgb(232 232 238);
+  --sidebar-border: rgb(31 31 38);
+  --sidebar-ring: #94a7c4;
+  --avatar-0: oklch(0.35 0.12 240);
+  --avatar-1: oklch(0.38 0.14 340);
+  --avatar-2: oklch(0.35 0.11 180);
+  --avatar-3: oklch(0.38 0.13 40);
+  --avatar-4: oklch(0.36 0.12 300);
+  --avatar-5: oklch(0.35 0.11 150);
+  --avatar-6: oklch(0.37 0.12 200);
+  --avatar-7: oklch(0.38 0.14 10);
+  --avatar-8: oklch(0.4 0.11 80);
+  --avatar-9: oklch(0.36 0.13 270);
+  --page: rgb(12 12 15);
+  --surface: rgb(19 19 24);
+  --hover: rgb(23 23 29);
+  --hairline: rgb(31 31 38);
+  --ink: rgb(232 232 238);
+  --ink-2: rgb(180 180 191);
+  --ink-3: rgb(154 154 166);
+  --accent-ink: #94a7c4;
+  --brand-red: #f0705c;
+  --brand-red-solid: #c2412f;
+  --brand-red-soft: rgb(240 112 92 / 0.12);
+  --good: #5fb387;
+  --good-soft: rgb(95 179 135 / 0.12);
+  --warn: #e0a64a;
+  --warn-soft: rgb(224 166 74 / 0.12);
+  --promise: #fb923c;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.4);
+  --lift: 0 8px 30px -10px rgb(0 0 0 / 0.6);
+  --drawer: -12px 0 40px -12px rgb(0 0 0 / 0.6);
+}
+
+a,
+button {
+  cursor: pointer;
+}
+
+input {
+  cursor: text;
+}
+
+/* Prevent mobile zoom on input focus by ensuring 16px minimum font size */
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 17px;
+  }
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+a[aria-disabled="true"],
+button[aria-disabled="true"],
+button:disabled,
+input[aria-disabled="true"],
+input:disabled {
+  cursor: not-allowed;
+}
+
+input[type="date"],
+input[type="datetime-local"],
+input[type="month"],
+input[type="time"] {
+  position: relative;
+}
+
+.dark ::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  position: absolute;
+  right: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+body {
+  font-family: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* The mobile pull-to-refresh (see layout/PullToRefresh.tsx) owns the overscroll
+   gesture: without this, Chrome for Android runs its own pull-to-refresh — a full
+   page reload — on top of ours, and iOS rubber-bands the page under the indicator.
+   Suppressing both here is what lets our touch listeners stay passive.
+   767px is the mobile breakpoint of useIsMobile(). */
+@media (max-width: 767px) {
+  html {
+    overscroll-behavior-y: none;
+  }
+}
+
+/* Phone tap targets (T30): every button, tab and icon button is at least 44px square.
+   Unlayered on purpose, so it also beats older max-md:min-h-9 utilities. */
+@media (max-width: 767px) {
+  button,
+  [role="button"],
+  [role="tab"],
+  summary {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* Wispr CRM type scale and motion (PRD 8.1, 8.2) */
+@layer components {
+  .page-title {
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .section-title {
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+  .kpi {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  .eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--ink-3);
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+  }
+  .rise-in {
+    animation: rise-in 300ms var(--ease-out-soft, ease-out) both;
+  }
+  .draw-in {
+    stroke-dasharray: var(--len, 1000);
+    stroke-dashoffset: var(--len, 1000);
+    animation: draw-in 900ms var(--ease-out-soft, ease-out) forwards;
+  }
+  .shimmer {
+    background: linear-gradient(90deg, transparent, rgb(148 163 184 / 0.18), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 1.2s linear infinite;
+  }
+  .pulse-once {
+    animation: pulse-once 1s var(--ease-out-soft, ease-out) 1;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes draw-in {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+@keyframes pulse-once {
+  0% {
+    box-shadow: 0 0 0 0 rgb(51 65 85 / 0.35);
+  }
+  100% {
+    box-shadow: 0 0 0 12px rgb(51 65 85 / 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rise-in,
+  .draw-in,
+  .shimmer,
+  .pulse-once {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+}
+
+/* Showcase backdrop (PRD 7.19): soft blue gradient with light streaks, Mesh hero framing. */
+.showcase-backdrop {
+  background:
+    radial-gradient(1200px 700px at 15% 10%, #dbeafe 0%, transparent 60%),
+    radial-gradient(900px 600px at 90% 90%, #c7d2fe 0%, transparent 60%),
+    linear-gradient(160deg, #eef4ff 0%, #c9dafb 55%, #a9c1f5 100%);
+}
+.showcase-streaks {
+  position: absolute;
+  inset: -20%;
+  background: repeating-linear-gradient(
+    115deg,
+    transparent 0 120px,
+    rgb(255 255 255 / 0.22) 120px 124px,
+    transparent 124px 260px
+  );
+  filter: blur(6px);
+  animation: showcase-drift 24s linear infinite;
+}
+.showcase-window {
+  transform: rotateX(4deg) rotateY(-6deg) rotateZ(0.6deg);
+  transform-origin: center;
+  box-shadow:
+    0 50px 120px -30px rgb(30 58 138 / 0.45),
+    0 20px 40px -20px rgb(30 58 138 / 0.3);
+}
+.showcase-ripple {
+  animation: showcase-ripple 650ms ease-out forwards;
+}
+@keyframes showcase-ripple {
+  from {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 0.9;
+  }
+  to {
+    transform: translate(-50%, -50%) scale(2.2);
+    opacity: 0;
+  }
+}
+@keyframes showcase-drift {
+  from {
+    transform: translateX(-4%);
+  }
+  to {
+    transform: translateX(4%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .showcase-streaks,
+  .showcase-ripple {
+    animation: none;
+  }
+}

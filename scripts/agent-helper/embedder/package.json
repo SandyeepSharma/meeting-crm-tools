@@ -1,0 +1,9 @@
+{
+  "name": "wispr-crm-embedder",
+  "private": true,
+  "description": "Local gte-small embeddings for the agent helper (keeps the model out of the 2 GB Docker VM).",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^3.7.0"
+  }
+}

@@ -1,0 +1,3001 @@
+{
+ "today": "2026-12-10",
+ "meetings": [
+  {
+   "id": "06da699c-4036-c71b-1e29-ae1bf4b10fc9",
+   "key": "harbor2",
+   "t": "Annapurna: ordering tool scope",
+   "d": "2026-12-09",
+   "h": "11:00",
+   "min": 45,
+   "c": "harbor",
+   "link": null,
+   "s": "Lalitha wants the three shops and the wholesale cafes on one ordering screen that also feeds the 4am baking list. Proposal is still owed, and no budget was named.",
+   "segments": [
+    {
+     "speaker": "Rahul",
+     "start_sec": 0,
+     "end_sec": 176,
+     "text": "Thanks for making time, Lalitha. Last week we got as far as the shape of it. Today I want to pin down what the order screen has to do on day one."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 193,
+     "end_sec": 419,
+     "text": "Good. I have been thinking about it all weekend. The first thing is that the girls in the shops write orders on paper, and the paper goes into a folder, and by four in the morning someone is reading my handwriting."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 436,
+     "end_sec": 503,
+     "text": "So the baking list is the real output. Everything else feeds that."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 520,
+     "end_sec": 729,
+     "text": "Exactly. If the list is right, I do not care how the orders come in. But I would love the cafes to order from their phone. Right now twelve of them text me, and I answer at night."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 746,
+     "end_sec": 789,
+     "text": "Twelve wholesale accounts, same loaves most weeks?"
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 807,
+     "end_sec": 889,
+     "text": "Mostly. Sourdough, the seeded rye, the small baguettes. A couple of them change on Fridays."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 907,
+     "end_sec": 1017,
+     "text": "Then a standing order that they can edit is better than a blank form. They tap, change a number, done."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1034,
+     "end_sec": 1183,
+     "text": "Yes. That is what I tried to explain to the last company and they built me a shopping cart. Nobody wants a shopping cart for twenty loaves."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1200,
+     "end_sec": 1310,
+     "text": "Right. I will mock up the order screen so you can see it on your phone before we write anything."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1328,
+     "end_sec": 1427,
+     "text": "Lovely. I will send you the list of our wholesale accounts tomorrow, with what each one usually takes."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1444,
+     "end_sec": 1532,
+     "text": "That helps a lot. What about the three shops, should the girls enter orders there too?"
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1549,
+     "end_sec": 1632,
+     "text": "Only for the big customised ones. Birthday cakes, weddings. The rest is just the till."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1649,
+     "end_sec": 1765,
+     "text": "Then the tool reads cake orders from a simple form and the standing wholesale orders, and builds one list per bakery."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1782,
+     "end_sec": 1887,
+     "text": "One list for the night shift, yes. My head baker Prakash will hate anything with more than two buttons."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1904,
+     "end_sec": 1954,
+     "text": "Two buttons it is. Print list, mark as baked."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1971,
+     "end_sec": 2059,
+     "text": "I like that. Now, hosting. I am nervous that I pay for something every month forever."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2077,
+     "end_sec": 2220,
+     "text": "It is a small monthly cost, and I will put it in the proposal as a separate line so you can see exactly what it is."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 2237,
+     "end_sec": 2280,
+     "text": "And if I want to stop?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2297,
+     "end_sec": 2363,
+     "text": "You keep your data. I export everything to a spreadsheet for you."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 2381,
+     "end_sec": 2491,
+     "text": "Good. Come to the shop on the fourteenth and see the early shift, then you will understand why two buttons."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2508,
+     "end_sec": 2574,
+     "text": "I would like that. I will put it in the diary now."
+    }
+   ],
+   "topics": [
+    {
+     "title": "The 4am baking list is the real output",
+     "ts_sec": 436,
+     "bullets": [
+      "Orders on paper are read by hand at 4am",
+      "The list must be right before anything else matters"
+     ]
+    },
+    {
+     "title": "Wholesale cafes reorder from their phone",
+     "ts_sec": 907,
+     "bullets": [
+      "Twelve cafes text Lalitha today",
+      "A standing order they edit beats a shopping cart"
+     ]
+    },
+    {
+     "title": "Hosting and leaving",
+     "ts_sec": 2297,
+     "bullets": [
+      "Monthly cost shown as its own line",
+      "Data export if she ever stops"
+     ]
+    }
+   ],
+   "dec": [
+    {
+     "text": "Build the standing wholesale order first, then the cake order form",
+     "q": "a standing order that they can edit is better than a blank form",
+     "ts": 907
+    },
+    {
+     "text": "Two buttons for the baking team: print list, mark as baked",
+     "q": "Two buttons it is",
+     "ts": 1904
+    }
+   ],
+   "recap": {
+    "where_we_are": [
+     "You want one list per bakery for the night shift.",
+     "Wholesale cafes will edit a standing order from their phone.",
+     "I will mock up the order screen and send the proposal."
+    ],
+    "decisions": [
+     "Standing wholesale orders come first",
+     "Two buttons for the baking team"
+    ],
+    "status": "sent",
+    "views": 2,
+    "extra": {
+     "title": "A tip for the wholesale list",
+     "body": "Group the cafes by delivery run, not by name, so the driver sees them in order."
+    }
+   }
+  },
+  {
+   "id": "62a57a55-c8eb-368e-74ec-195e48544fbd",
+   "key": "fjord2",
+   "t": "Sahyadri: pilot pricing",
+   "d": "2026-12-08",
+   "h": "14:00",
+   "min": 52,
+   "c": "fjord",
+   "link": null,
+   "s": "Siddharth likes the pilot but Rs 6.4L is above what he can sign alone. Rahul will send a revised quote with two options tomorrow, and legal signs the NDA by Friday.",
+   "segments": [
+    {
+     "speaker": "Rahul",
+     "start_sec": 0,
+     "end_sec": 130,
+     "text": "Siddharth, thanks for coming back so quickly. I sent the pilot scope on Friday. Did the board see it?"
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 152,
+     "end_sec": 324,
+     "text": "They did. The shape is right. One customer group, the status assistant on the web chat, answers pulled from the tracking data. They liked that."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 345,
+     "end_sec": 399,
+     "text": "Good. And the number?"
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 420,
+     "end_sec": 558,
+     "text": "That is the conversation. Six and a half lakh is more than I can sign without going back to them."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 580,
+     "end_sec": 745,
+     "text": "It is Rs 6.4 lakh for eight weeks, including the setup on your tracking data and two rounds of testing with your own staff."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 766,
+     "end_sec": 938,
+     "text": "I understand what is in it. I just need something I can sign myself, or a very clear reason to take it to the board."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 960,
+     "end_sec": 1015,
+     "text": "What is the number you can sign alone?"
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 1036,
+     "end_sec": 1112,
+     "text": "Five lakh. Maybe a little more if the scope is smaller."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1133,
+     "end_sec": 1333,
+     "text": "Then let me give you two options. A smaller pilot at the number you can sign, with fewer message types, and the full one with the second warehouse included."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 1354,
+     "end_sec": 1458,
+     "text": "That works. The second warehouse uses a different system, so that part worries me anyway."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1479,
+     "end_sec": 1596,
+     "text": "It would be added later in either case. I would rather not promise it in eight weeks."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 1618,
+     "end_sec": 1817,
+     "text": "Honest answer, I appreciate it. What about the wrong date problem? If the assistant says a pallet arrives Tuesday and it arrives Friday, I will get a hundred calls."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1839,
+     "end_sec": 2025,
+     "text": "The assistant never guesses. It only repeats the date in your system and says when that was last updated. If the data is stale, it says so."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 2046,
+     "end_sec": 2136,
+     "text": "That is what I need to tell the board. Put it in writing."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2157,
+     "end_sec": 2295,
+     "text": "I will put it in the quote as a rule. I will send a revised quote tomorrow with two options."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 2316,
+     "end_sec": 2474,
+     "text": "Good. We also need the NDA before I give you anything real. I will push, and legal will sign the NDA by Friday."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2496,
+     "end_sec": 2599,
+     "text": "Perfect. After that I need a read only view of the tracking data, nothing live."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 2621,
+     "end_sec": 2724,
+     "text": "I will get you read access to the sandbox. It will take a few days."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2745,
+     "end_sec": 2821,
+     "text": "Then the pilot can start the week after the board meets."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 2842,
+     "end_sec": 2973,
+     "text": "Before the January peak, ideally. Send me the quote and I will take the smaller one to the board."
+    }
+   ],
+   "topics": [
+    {
+     "title": "Price is above his sign off limit",
+     "ts_sec": 420,
+     "bullets": [
+      "Full pilot Rs 6.4L for eight weeks",
+      "He can sign about Rs 5L alone"
+     ]
+    },
+    {
+     "title": "Two options",
+     "ts_sec": 1133,
+     "bullets": [
+      "Smaller pilot at his sign off number",
+      "Full pilot with the second warehouse later"
+     ]
+    },
+    {
+     "title": "The assistant never guesses dates",
+     "ts_sec": 1839,
+     "bullets": [
+      "Repeats the date in the tracking system",
+      "Says when the data was last updated"
+     ]
+    }
+   ],
+   "dec": [
+    {
+     "text": "Send two quote options: a smaller pilot and the full pilot",
+     "q": "give you two options",
+     "ts": 1133
+    },
+    {
+     "text": "The assistant only repeats dates from the system and flags stale data",
+     "q": "It only repeats the date in your system",
+     "ts": 1839
+    }
+   ],
+   "recap": {
+    "where_we_are": [
+     "The pilot scope is right for the board.",
+     "The full price is above your sign off limit.",
+     "You will see a smaller option and a full option."
+    ],
+    "decisions": [
+     "Two quote options",
+     "The assistant never guesses a delivery date"
+    ],
+    "status": "viewed",
+    "views": 3
+   }
+  },
+  {
+   "id": "b86f3a7d-5e27-3fc1-8c47-6227f93edc79",
+   "key": "private1",
+   "t": "Private call",
+   "d": "2026-12-05",
+   "h": "20:00",
+   "min": 25,
+   "c": null,
+   "link": null,
+   "s": "",
+   "private": "Marked private by you"
+  },
+  {
+   "id": "08d8452f-d620-28fb-3876-1833a4129a92",
+   "key": "brightwell1",
+   "t": "Kaveri Dental Care: appointment reminders",
+   "d": "2026-12-04",
+   "h": "10:30",
+   "min": 47,
+   "c": "brightwell",
+   "link": null,
+   "s": "Missed appointments cost roughly one chair day a week. Nandini wants text reminders patients can answer in one word. No budget discussed and no other decision maker named.",
+   "segments": [
+    {
+     "speaker": "Rahul",
+     "start_sec": 0,
+     "end_sec": 97,
+     "text": "Nandini, tell me how it works today when somebody does not turn up."
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 120,
+     "end_sec": 285,
+     "text": "Honestly it is a mess. Reception sees an empty chair at ten, phones the patient, nobody answers, and the slot is gone."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 308,
+     "end_sec": 367,
+     "text": "How often does that happen?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 390,
+     "end_sec": 525,
+     "text": "Across the four clinics maybe thirty a week. It is about one chair day a week we lose."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 548,
+     "end_sec": 607,
+     "text": "And reminders today?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 630,
+     "end_sec": 757,
+     "text": "A girl at each clinic rings the next day patients. When she is off sick, nobody does."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 781,
+     "end_sec": 938,
+     "text": "What if the patient got a text two days before and again the morning of, and could answer with one word?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 961,
+     "end_sec": 1019,
+     "text": "Yes or no, you mean."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1043,
+     "end_sec": 1140,
+     "text": "Yes confirms, no frees the slot and offers it to a waiting list."
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 1164,
+     "end_sec": 1298,
+     "text": "I love the waiting list idea. We have people who ask to be called if something opens up."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1322,
+     "end_sec": 1380,
+     "text": "Where is that list kept?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 1403,
+     "end_sec": 1501,
+     "text": "In a notebook at each desk. I know. Do not tell the dentists."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1524,
+     "end_sec": 1689,
+     "text": "I will send you two example flows, one plain and one that includes the waiting list, so you can see the difference."
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 1712,
+     "end_sec": 1809,
+     "text": "Please. And I can pull the no-show numbers for last quarter by clinic."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1833,
+     "end_sec": 1938,
+     "text": "That would make the case for the dentists. What did the last vendor do?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 1961,
+     "end_sec": 2133,
+     "text": "A reminder company. They locked us in for two years and it never handled the replies. We stopped using it after six months."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2157,
+     "end_sec": 2254,
+     "text": "Then no lock in. Month to month, and you own the message list."
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 2277,
+     "end_sec": 2457,
+     "text": "That would help me a lot. One thing though, I am not the only one who decides. The two senior dentists have to agree."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2480,
+     "end_sec": 2570,
+     "text": "Would it be useful if I joined one short call with them?"
+    },
+    {
+     "speaker": "Nandini",
+     "start_sec": 2594,
+     "end_sec": 2683,
+     "text": "Maybe after I have the numbers. Let me see what they say."
+    }
+   ],
+   "topics": [
+    {
+     "title": "What a no-show costs",
+     "ts_sec": 390,
+     "bullets": [
+      "About thirty a week across four clinics",
+      "Reminder calls depend on one person per clinic"
+     ]
+    },
+    {
+     "title": "One word replies and a waiting list",
+     "ts_sec": 1043,
+     "bullets": [
+      "Text two days before and the morning of",
+      "Freed slots offered to people on the waiting list"
+     ]
+    },
+    {
+     "title": "No lock in",
+     "ts_sec": 1961,
+     "bullets": [
+      "Last vendor never handled replies",
+      "Month to month, they own the message list"
+     ]
+    }
+   ],
+   "dec": [
+    {
+     "text": "Offer month to month terms with no lock in",
+     "q": "Month to month, and you own the message list",
+     "ts": 2157
+    }
+   ]
+  },
+  {
+   "id": "caafcd75-3e5f-2192-878b-a81a0f5c7408",
+   "key": "northgate1",
+   "t": "Banyan Vets: discharge notes",
+   "d": "2026-12-02",
+   "h": "16:00",
+   "min": 55,
+   "c": "northgate",
+   "link": null,
+   "s": "Sneha wants discharge notes drafted from vet dictation, as long as nothing leaves the group's own cloud account. Rs 4.2L quoted. IT lead Gaurav will be introduced.",
+   "segments": [
+    {
+     "speaker": "Sneha",
+     "start_sec": 0,
+     "end_sec": 239,
+     "text": "Dhruv said you built something for a timber yard. A vet clinic is not a timber yard, but the problem sounds similar. Too much paperwork after the real work."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 265,
+     "end_sec": 389,
+     "text": "That is the pattern. Tell me what happens after a vet finishes with an animal."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 415,
+     "end_sec": 696,
+     "text": "They write the discharge note. Medication, what to watch for, when to come back. It takes ten minutes for a simple case and thirty for a complicated one. Across six clinics that is hours."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 722,
+     "end_sec": 787,
+     "text": "Do they type or dictate?"
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 813,
+     "end_sec": 920,
+     "text": "Some dictate into their phones. Most type late at night. They hate it."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 946,
+     "end_sec": 1120,
+     "text": "So the tool listens to a short dictation, drafts the note in your template, and the vet checks and corrects it."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 1145,
+     "end_sec": 1278,
+     "text": "Checks is the important word. Nothing goes to a client unless a vet has read it."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1304,
+     "end_sec": 1486,
+     "text": "Agreed. The vet always approves. I would also show which sentence came from which part of the dictation, so checking is quick."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 1511,
+     "end_sec": 1685,
+     "text": "That is clever. Now the hard part. Our records cannot leave our own cloud account. The board was clear about that."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1711,
+     "end_sec": 1885,
+     "text": "Then I build it inside your account, not mine. You own the keys, I get access only while I am building."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 1910,
+     "end_sec": 2026,
+     "text": "Our IT lead, Gaurav, will want to hear that from you, not from me."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2052,
+     "end_sec": 2209,
+     "text": "I will send a one page note on how the data is handled, so he can read it first."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 2235,
+     "end_sec": 2318,
+     "text": "Good. And I will introduce you to Gaurav this week."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2344,
+     "end_sec": 2517,
+     "text": "On pricing, for the version with dictation, drafting and the vaccination reminders, it is Rs 4.2 lakh as a fixed price."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 2543,
+     "end_sec": 2642,
+     "text": "Fixed price is good. I do not want a surprise in March."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2668,
+     "end_sec": 2809,
+     "text": "Fixed, with a clear list of what is in it. I will put it in the proposal."
+    },
+    {
+     "speaker": "Sneha",
+     "start_sec": 2835,
+     "end_sec": 2975,
+     "text": "Send it. I need to bring it to the partners at the next meeting, around the eighteenth."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 3001,
+     "end_sec": 3142,
+     "text": "Then I will get the data note to you first, and the proposal is already with you."
+    }
+   ],
+   "topics": [
+    {
+     "title": "Discharge notes eat the evenings",
+     "ts_sec": 415,
+     "bullets": [
+      "Thirty minutes for a complicated case",
+      "Most vets type late at night"
+     ]
+    },
+    {
+     "title": "A vet always approves",
+     "ts_sec": 1145,
+     "bullets": [
+      "Each sentence points back to the dictation"
+     ]
+    },
+    {
+     "title": "Data stays in their own cloud",
+     "ts_sec": 1511,
+     "bullets": [
+      "Built inside the group's account",
+      "Rahul has access only while building"
+     ]
+    }
+   ],
+   "dec": [
+    {
+     "text": "Build inside Banyan's own cloud account",
+     "q": "Then I build it inside your account",
+     "ts": 1711
+    },
+    {
+     "text": "Fixed price of Rs 4.2L for dictation, drafting and vaccination reminders",
+     "q": "it is Rs 4.2 lakh as a fixed price",
+     "ts": 2344
+    }
+   ],
+   "recap": {
+    "where_we_are": [
+     "A vet reviews every note before it reaches a client.",
+     "The tool is built inside your own cloud account.",
+     "Fixed price proposal is with you."
+    ],
+    "decisions": [
+     "Built in Banyan's cloud account",
+     "Fixed price of Rs 4.2L"
+    ],
+    "status": "sent",
+    "views": 1
+   }
+  },
+  {
+   "id": "824ea1ae-6e8a-92dc-8909-a4af5cefc1dd",
+   "key": "harbor1",
+   "t": "Annapurna: intro call",
+   "d": "2026-12-01",
+   "h": "15:00",
+   "min": 38,
+   "c": "harbor",
+   "link": null,
+   "s": "First call with Lalitha. She tried a generic ordering app and dropped it. Rahul promised a proposal with scope, timeline and hosting cost by 5 December.",
+   "segments": [
+    {
+     "speaker": "Lalitha",
+     "start_sec": 0,
+     "end_sec": 203,
+     "text": "Pallavi said you build practical tools for small businesses. I need to say first, I have been burned by an ordering app."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 232,
+     "end_sec": 304,
+     "text": "What went wrong with it?"
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 332,
+     "end_sec": 536,
+     "text": "It was built for restaurants. My customers are cafes that want twenty loaves. The app wanted photos and categories and a basket."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 564,
+     "end_sec": 638,
+     "text": "So what would a good week look like?"
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 667,
+     "end_sec": 843,
+     "text": "Orders arrive in one place, the baking list prints itself, and I stop reading my own handwriting at midnight."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 871,
+     "end_sec": 1056,
+     "text": "That sounds like a small tool, not a platform. I would start with the wholesale accounts and the baking list."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1085,
+     "end_sec": 1157,
+     "text": "How long would that take?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1186,
+     "end_sec": 1389,
+     "text": "A few weeks for a first version you can use. I would want to see an early shift before I build anything."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1418,
+     "end_sec": 1490,
+     "text": "Come and see. We start at four."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1519,
+     "end_sec": 1694,
+     "text": "I will send you a proposal with the scope, the timeline and what hosting costs each month, by Friday."
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 1723,
+     "end_sec": 1834,
+     "text": "Perfect. I am a person who likes to see everything written down."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1863,
+     "end_sec": 2057,
+     "text": "Then you will like the proposal. One more thing, could you send me a photo of your weekly paper order sheet?"
+    },
+    {
+     "speaker": "Lalitha",
+     "start_sec": 2086,
+     "end_sec": 2159,
+     "text": "I will do that after the shop closes."
+    }
+   ],
+   "dec": [
+    {
+     "text": "Start with wholesale accounts and the baking list",
+     "q": "I would start with the wholesale accounts and the baking list",
+     "ts": 871
+    }
+   ]
+  },
+  {
+   "id": "5dbba08c-577b-98d2-d37f-c8e62ca8a6a4",
+   "key": "sunrise1",
+   "t": "Udaan Learning: homework helper idea",
+   "d": "2026-11-30",
+   "h": "12:00",
+   "min": 33,
+   "c": "sunrise",
+   "link": null,
+   "s": "Pooja wants a homework helper that tutors review before pupils see answers. Rahul will write a one page outline and ask who signs off on pupil data.",
+   "segments": [
+    {
+     "speaker": "Pooja",
+     "start_sec": 0,
+     "end_sec": 171,
+     "text": "We have 180 pupils and twelve tutors. The tutors spend half their time answering the same homework questions."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 201,
+     "end_sec": 275,
+     "text": "What kind of questions?"
+    },
+    {
+     "speaker": "Pooja",
+     "start_sec": 305,
+     "end_sec": 439,
+     "text": "Fractions, essay structure, what a question is asking. Things a patient helper could explain."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 468,
+     "end_sec": 545,
+     "text": "What worries you about giving pupils a helper?"
+    },
+    {
+     "speaker": "Pooja",
+     "start_sec": 575,
+     "end_sec": 718,
+     "text": "That it gives the wrong answer or does the homework for them. Parents would complain."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 747,
+     "end_sec": 938,
+     "text": "Then the helper explains and asks questions back, and the tutor reviews a sample of what it says each week."
+    },
+    {
+     "speaker": "Pooja",
+     "start_sec": 968,
+     "end_sec": 1121,
+     "text": "Tutors reviewing before pupils see it would be even better, at least in the first term."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1150,
+     "end_sec": 1284,
+     "text": "That is possible. For a pilot, one class, answers held until a tutor approves."
+    },
+    {
+     "speaker": "Pooja",
+     "start_sec": 1314,
+     "end_sec": 1447,
+     "text": "Let us do one class. I will confirm how many pupils are in it."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1477,
+     "end_sec": 1592,
+     "text": "I will write a one page outline and send it to you."
+    },
+    {
+     "speaker": "Pooja",
+     "start_sec": 1621,
+     "end_sec": 1745,
+     "text": "And pupil data? I need to find out who signs off on that."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1775,
+     "end_sec": 1871,
+     "text": "Find that out first. It decides what I can build."
+    }
+   ]
+  },
+  {
+   "id": "526bbb34-c4ee-909c-bf4f-e71943b08b28",
+   "key": "windmill2",
+   "t": "Chakra Cycles: reseller terms",
+   "d": "2026-11-27",
+   "h": "17:00",
+   "min": 42,
+   "c": "windmill",
+   "link": null,
+   "s": "Zubin wants to resell repair tracking under his own brand. They are close on margin: he asks for 40 percent, Rahul offers 30.",
+   "segments": [
+    {
+     "speaker": "Zubin",
+     "start_sec": 0,
+     "end_sec": 251,
+     "text": "I have looked at the margin sheet. Thirty percent is low for me. I carry the support."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 297,
+     "end_sec": 412,
+     "text": "What would you want?"
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 458,
+     "end_sec": 606,
+     "text": "Forty. Remember I also do the onboarding for each shop."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 652,
+     "end_sec": 991,
+     "text": "If you do onboarding, I can go to thirty five, and I take a setup fee off the top for each new shop."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 1037,
+     "end_sec": 1153,
+     "text": "How much is the setup fee?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1199,
+     "end_sec": 1317,
+     "text": "Rs 15K per shop, paid by the shop."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 1363,
+     "end_sec": 1585,
+     "text": "I can live with that if the first two shops are covered by the retainer."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1631,
+     "end_sec": 1837,
+     "text": "I think that works. Two shops in the retainer, the rest pay the setup."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 1883,
+     "end_sec": 2090,
+     "text": "Let me think about it over the weekend. I like the brand being mine."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2136,
+     "end_sec": 2373,
+     "text": "Of course. I will send a clean one page of the terms once you say yes."
+    }
+   ]
+  },
+  {
+   "id": "2f40a72f-9b20-af95-f98f-dd30920f441e",
+   "key": "casaverde1",
+   "t": "Rangoli Design Studio: client portal",
+   "d": "2026-11-26",
+   "h": "11:00",
+   "min": 30,
+   "c": "casaverde",
+   "link": null,
+   "s": "Ishita likes the idea of a client portal for mood boards but needs her two partners to agree on budget first.",
+   "segments": [
+    {
+     "speaker": "Ishita",
+     "start_sec": 0,
+     "end_sec": 195,
+     "text": "Every project is forty emails of mood boards and yes, no, maybe. I want one place."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 233,
+     "end_sec": 440,
+     "text": "A portal where the client sees the board, comments on each image, and approves with a button."
+    },
+    {
+     "speaker": "Ishita",
+     "start_sec": 478,
+     "end_sec": 600,
+     "text": "Exactly that. My partners will ask what it costs, though."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 638,
+     "end_sec": 833,
+     "text": "Rough range would be a few lakh, depending on how many features. I would start small."
+    },
+    {
+     "speaker": "Ishita",
+     "start_sec": 871,
+     "end_sec": 1018,
+     "text": "I need to talk to the partners before I commit to anything."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1056,
+     "end_sec": 1151,
+     "text": "Of course. When do you meet?"
+    },
+    {
+     "speaker": "Ishita",
+     "start_sec": 1189,
+     "end_sec": 1335,
+     "text": "Monday. I will tell you the budget once the partners have met."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1373,
+     "end_sec": 1556,
+     "text": "Good. If it helps, I can send a one page overview for them to read."
+    },
+    {
+     "speaker": "Ishita",
+     "start_sec": 1594,
+     "end_sec": 1689,
+     "text": "That would be useful, thank you."
+    }
+   ]
+  },
+  {
+   "id": "740a6a60-23bd-e684-b1e2-456fd11a3bab",
+   "key": "fjord1",
+   "t": "Sahyadri: first call",
+   "d": "2026-11-24",
+   "h": "14:30",
+   "min": 40,
+   "c": "fjord",
+   "link": null,
+   "s": "Siddharth fields about forty shipment status calls on a busy morning. He wants an assistant that answers from the tracking data. Security review comes first.",
+   "segments": [
+    {
+     "speaker": "Siddharth",
+     "start_sec": 0,
+     "end_sec": 437,
+     "text": "On a busy morning my team gets forty calls from customers asking where their shipment is. They have the answer in the tracking screen and spend five minutes per call."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 483,
+     "end_sec": 600,
+     "text": "And customers can see the tracking page themselves?"
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 645,
+     "end_sec": 776,
+     "text": "In theory. They do not like it. They phone."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 822,
+     "end_sec": 1085,
+     "text": "So an assistant that answers the same question in chat, using the same data, in the customer's language."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 1130,
+     "end_sec": 1349,
+     "text": "Yes. But my board will insist on a security review before I give anyone data."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1395,
+     "end_sec": 1657,
+     "text": "That is sensible. I can answer a standard questionnaire. I will fill in the security questionnaire this week."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 1703,
+     "end_sec": 1907,
+     "text": "That would help. Then we can talk about a pilot with one customer group."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1953,
+     "end_sec": 2099,
+     "text": "Let us schedule the second call for scope and price."
+    },
+    {
+     "speaker": "Siddharth",
+     "start_sec": 2144,
+     "end_sec": 2258,
+     "text": "Good. Thursday week works."
+    }
+   ]
+  },
+  {
+   "id": "ba275c4e-69e2-bfec-555b-027a3cf110d2",
+   "key": "private2",
+   "t": "Private call",
+   "d": "2026-11-21",
+   "h": "21:00",
+   "min": 40,
+   "c": null,
+   "link": null,
+   "s": "",
+   "private": "Flagged as personal by the privacy gate"
+  },
+  {
+   "id": "ddeacdb0-f5f1-7ecf-51e9-c5325f89ee96",
+   "key": "brandt2",
+   "t": "Qureshi and Sons: handover review",
+   "d": "2026-11-19",
+   "h": "10:00",
+   "min": 35,
+   "c": "brandt",
+   "link": null,
+   "s": "The stock and cut list tool is live and the yard uses it daily. Farhan will send feedback after one week of use and asked who fixes it on a Saturday.",
+   "segments": [
+    {
+     "speaker": "Farhan",
+     "start_sec": 0,
+     "end_sec": 236,
+     "text": "It is working. The yard manager prints the cut lists every morning, which I never thought I would see."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 275,
+     "end_sec": 372,
+     "text": "Anything that annoys people?"
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 411,
+     "end_sec": 710,
+     "text": "Small things. The unit column is confusing, and nobody likes the old password. I will write down everything that annoys us after a week."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 749,
+     "end_sec": 873,
+     "text": "Perfect. Do the yard staff know how to use it?"
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 912,
+     "end_sec": 1049,
+     "text": "Barely. Half of them were on holiday when you showed it."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1088,
+     "end_sec": 1300,
+     "text": "Then I will record a short training video for the yard. Five minutes, with their own screen."
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 1339,
+     "end_sec": 1563,
+     "text": "That would be gold. And another question. If it breaks on a Saturday morning, who do I call?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1602,
+     "end_sec": 1826,
+     "text": "There is a monthly care plan for that, with a response time. I will send you the price."
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 1865,
+     "end_sec": 1977,
+     "text": "Send it. I like having one number to ring."
+    }
+   ],
+   "dec": [
+    {
+     "text": "Record a short training video for the yard team",
+     "q": "I will record a short training video for the yard",
+     "ts": 1088
+    }
+   ]
+  },
+  {
+   "id": "e4c86aed-7a05-f91f-be53-950a7f9f96d3",
+   "key": "tidewater1",
+   "t": "Palolem: pricing session",
+   "d": "2026-11-17",
+   "h": "09:00",
+   "min": 50,
+   "c": "tidewater",
+   "link": null,
+   "s": "Savio undercharges beginners and dreads saying a higher price out loud. Agreed three simple packages, and he will try them on two customers.",
+   "segments": [
+    {
+     "speaker": "Savio",
+     "start_sec": 0,
+     "end_sec": 182,
+     "text": "I have fourteen different lesson prices and I cannot remember them myself."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 229,
+     "end_sec": 348,
+     "text": "Which three lessons do you sell most?"
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 396,
+     "end_sec": 563,
+     "text": "Beginner group lesson, private lesson, and the summer week for kids."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 610,
+     "end_sec": 793,
+     "text": "Then three packages. Group, private, summer week. Each with one clear price."
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 840,
+     "end_sec": 1023,
+     "text": "Then people will compare me with the big school down the beach."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1070,
+     "end_sec": 1238,
+     "text": "They already do. What do they charge for a group lesson?"
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 1285,
+     "end_sec": 1422,
+     "text": "Rs 1,200. I charge 900 because I feel bad."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1469,
+     "end_sec": 1621,
+     "text": "What would you charge if you did not feel bad?"
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 1669,
+     "end_sec": 1821,
+     "text": "Eleven hundred. I do not know why that scares me."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1868,
+     "end_sec": 2051,
+     "text": "Say it out loud once more, as a sentence to a customer."
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 2098,
+     "end_sec": 2311,
+     "text": "It is eleven hundred rupees for the group lesson and it includes the board."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 2359,
+     "end_sec": 2602,
+     "text": "That sounded fine. I will send you the pricing worksheet so you can write all three."
+    },
+    {
+     "speaker": "Savio",
+     "start_sec": 2650,
+     "end_sec": 2832,
+     "text": "And I will try the new prices on two customers this week."
+    }
+   ]
+  },
+  {
+   "id": "fa60da28-ab1c-a9e5-ca0b-9673c831a50e",
+   "key": "yuki1",
+   "t": "Tanvi: swapping scoping notes",
+   "d": "2026-11-14",
+   "h": "18:00",
+   "min": 28,
+   "c": "yuki",
+   "link": null,
+   "s": "Catch up with Tanvi on how each of them scopes a first call. Rahul promised his scoping call template.",
+   "segments": [
+    {
+     "speaker": "Tanvi",
+     "start_sec": 0,
+     "end_sec": 229,
+     "text": "How do you start a scoping call? I ramble for twenty minutes before I ask anything useful."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 271,
+     "end_sec": 581,
+     "text": "I ask three things in the first ten minutes: what happens today, what a good week looks like, and what they have tried."
+    },
+    {
+     "speaker": "Tanvi",
+     "start_sec": 623,
+     "end_sec": 728,
+     "text": "And money?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 770,
+     "end_sec": 959,
+     "text": "Before minute twenty. If I leave it to the end, it never comes up."
+    },
+    {
+     "speaker": "Tanvi",
+     "start_sec": 1001,
+     "end_sec": 1136,
+     "text": "I am bad at that. Can I see your template?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1178,
+     "end_sec": 1353,
+     "text": "I will send you my scoping call template. It is just a page."
+    },
+    {
+     "speaker": "Tanvi",
+     "start_sec": 1395,
+     "end_sec": 1570,
+     "text": "Thank you. I will send you mine for follow up emails in return."
+    }
+   ]
+  },
+  {
+   "id": "b9fca4e6-2d2e-1ec2-40b7-aeda47610f82",
+   "key": "cole1",
+   "t": "Kavita Bose: user research call",
+   "d": "2026-11-12",
+   "h": "13:00",
+   "min": 35,
+   "c": "cole",
+   "link": null,
+   "s": "Research call about how a solo lawyer tracks what she owes clients. She keeps a sticky note and a calendar, and wants nothing that stores case details.",
+   "segments": [
+    {
+     "speaker": "Rahul",
+     "start_sec": 0,
+     "end_sec": 336,
+     "text": "Thanks for doing this. I will not pitch you anything. I just want to understand how you keep track of what you have promised clients."
+    },
+    {
+     "speaker": "Kavita",
+     "start_sec": 379,
+     "end_sec": 608,
+     "text": "A yellow sticky note on my monitor and a calendar. When it gets full I rewrite it."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 650,
+     "end_sec": 755,
+     "text": "What do you forget?"
+    },
+    {
+     "speaker": "Kavita",
+     "start_sec": 797,
+     "end_sec": 1053,
+     "text": "Small things. Calling a client back Thursday, sending a form. Not the big deadlines, those are in the calendar."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1095,
+     "end_sec": 1216,
+     "text": "Would a weekly list of what you owe help?"
+    },
+    {
+     "speaker": "Kavita",
+     "start_sec": 1258,
+     "end_sec": 1501,
+     "text": "Yes, as long as it never stores case details. Only the promise, the client's first name, the day."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1543,
+     "end_sec": 1826,
+     "text": "That is helpful to know. I will send you my notes from today so you can correct anything I got wrong."
+    },
+    {
+     "speaker": "Kavita",
+     "start_sec": 1868,
+     "end_sec": 1973,
+     "text": "Please do."
+    }
+   ]
+  },
+  {
+   "id": "f13f0340-3dda-f4b7-c871-8813db9a225e",
+   "key": "kestrel1",
+   "t": "Dhruv Naidu: referral catch up",
+   "d": "2026-11-10",
+   "h": "16:30",
+   "min": 36,
+   "c": "kestrel",
+   "link": null,
+   "s": "Dhruv offered to introduce Rahul to Sneha at Banyan. He will send a sample survey report so Rahul can see what could be automated.",
+   "segments": [
+    {
+     "speaker": "Dhruv",
+     "start_sec": 0,
+     "end_sec": 318,
+     "text": "I mentioned you to a vet group I fly for. They said the paperwork is killing them."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 377,
+     "end_sec": 545,
+     "text": "That is very kind. Who should I speak to?"
+    },
+    {
+     "speaker": "Dhruv",
+     "start_sec": 604,
+     "end_sec": 847,
+     "text": "Sneha Joshi, she runs operations. I will tell her to expect your email."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 906,
+     "end_sec": 1243,
+     "text": "Thank you. Can I return the favour? Your survey reports sound like a lot of copy and paste."
+    },
+    {
+     "speaker": "Dhruv",
+     "start_sec": 1302,
+     "end_sec": 1489,
+     "text": "They are. Twenty pages with the same structure every time."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1548,
+     "end_sec": 1810,
+     "text": "I would like to see one. Even an old one with the names blanked."
+    },
+    {
+     "speaker": "Dhruv",
+     "start_sec": 1868,
+     "end_sec": 2015,
+     "text": "I will send you a sample report."
+    }
+   ]
+  },
+  {
+   "id": "981c5569-f601-f4c5-ee6c-21e6506b485c",
+   "key": "windmill1",
+   "t": "Chakra Cycles: first call",
+   "d": "2026-11-06",
+   "h": "17:00",
+   "min": 44,
+   "c": "windmill",
+   "link": null,
+   "s": "Zubin runs two bike shops and a small web agency. He wants to resell Rahul's repair tracking under his own brand and asked for the margin sheet.",
+   "segments": [
+    {
+     "speaker": "Zubin",
+     "start_sec": 0,
+     "end_sec": 614,
+     "text": "My shops use paper tags for repairs. Customers phone to ask if their bike is ready, and my agency clients keep asking for the same thing in other shops."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 680,
+     "end_sec": 913,
+     "text": "Repair tracking with a text message when the bike is ready."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 979,
+     "end_sec": 1318,
+     "text": "Right. I do not want to build it, I want to sell it under my name."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1384,
+     "end_sec": 1659,
+     "text": "That is a reseller deal. You sell and onboard, I build and maintain."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 1726,
+     "end_sec": 1891,
+     "text": "What is my cut?"
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1957,
+     "end_sec": 2190,
+     "text": "I will send you the margin sheet with a few options."
+    },
+    {
+     "speaker": "Zubin",
+     "start_sec": 2256,
+     "end_sec": 2468,
+     "text": "Good. Make it simple, I do not read long documents."
+    }
+   ]
+  },
+  {
+   "id": "80c92f5d-096f-9de4-4c74-ceda9d2ef4b7",
+   "key": "marchetti1",
+   "t": "Ahluwalia Wines: tasting notes assistant",
+   "d": "2026-11-03",
+   "h": "12:00",
+   "min": 32,
+   "c": "marchetti",
+   "link": null,
+   "s": "Simran wanted tasting notes drafted for her sales reps but decided to wait a year. Rahul invoiced the discovery call.",
+   "segments": [
+    {
+     "speaker": "Simran",
+     "start_sec": 0,
+     "end_sec": 259,
+     "text": "My reps write tasting notes in five different styles. I would love one voice."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 317,
+     "end_sec": 594,
+     "text": "A tool that drafts the note from a few tags, and the rep edits it."
+    },
+    {
+     "speaker": "Simran",
+     "start_sec": 652,
+     "end_sec": 967,
+     "text": "It sounds right. But honestly, the year has been rough and the board wants us to wait."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1025,
+     "end_sec": 1284,
+     "text": "I understand. Would you like me to keep the idea warm for next autumn?"
+    },
+    {
+     "speaker": "Simran",
+     "start_sec": 1342,
+     "end_sec": 1583,
+     "text": "Please. And send me the invoice, you did give me real help today."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1640,
+     "end_sec": 1785,
+     "text": "I will send the invoice for today."
+    }
+   ]
+  },
+  {
+   "id": "770700e5-4be8-9d72-6e45-42d03c6b9f14",
+   "key": "brandt1",
+   "t": "Qureshi and Sons: kickoff",
+   "d": "2026-10-29",
+   "h": "10:00",
+   "min": 41,
+   "c": "brandt",
+   "link": null,
+   "s": "Kickoff for the stock and cut list tool. Farhan walked through the yard and listed what the sales desk needs to see.",
+   "segments": [
+    {
+     "speaker": "Farhan",
+     "start_sec": 0,
+     "end_sec": 521,
+     "text": "The sales desk never knows what is in the yard. They phone the yard manager, who walks outside and counts."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 602,
+     "end_sec": 1123,
+     "text": "So the first screen is stock by product and length, updated when the yard scans a pack in or out."
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 1205,
+     "end_sec": 1518,
+     "text": "Yes. Cut lists second. The saw operators work from a paper list."
+    },
+    {
+     "speaker": "Rahul",
+     "start_sec": 1599,
+     "end_sec": 1938,
+     "text": "I will build stock first, then print cut lists from the same data."
+    },
+    {
+     "speaker": "Farhan",
+     "start_sec": 2019,
+     "end_sec": 2280,
+     "text": "Fine. I have signed the quote, let us start Monday."
+    }
+   ]
+  }
+ ],
+ "clients": [
+  {
+   "id": "harbor",
+   "name": "Lalitha Iyer",
+   "org": "Annapurna Bakers (3 shops and wholesale)",
+   "type": "Build project",
+   "stage": "Proposal owed",
+   "value": "Rs 2 to 3L build, hosting extra",
+   "heat": 4,
+   "city": "Goa",
+   "about": "Third generation bakery with three shops and a growing wholesale side. Orders still come in on paper sheets and phone calls.",
+   "wants": [
+    "Online ordering for the three shops",
+    "A daily baking planner that reads the orders",
+    "Wholesale accounts able to reorder from their phone"
+   ],
+   "theyOwe": [
+    "Photo of the weekly paper order sheet"
+   ],
+   "upsell": [
+    {
+     "t": "Wholesale portal with standing orders",
+     "w": "Lalitha mentioned twelve cafes that order the same loaves every week."
+    },
+    {
+     "t": "Monthly sales summary by shop",
+     "w": "She compares the three shops by hand on Sundays."
+    }
+   ],
+   "prep": [
+    "Send the proposal first: it is five days past the promised date",
+    "Bring the order screen mock-up",
+    "Ask which shop should pilot the tool"
+   ],
+   "first": "Lalitha",
+   "last": "Iyer",
+   "title": "Owner",
+   "company": "Annapurna Bakers",
+   "sector": "retail",
+   "company_desc": "Family bakery with three shops and about a dozen wholesale accounts.",
+   "size": 34,
+   "rel": "client",
+   "deal": {
+    "name": "Annapurna online ordering and baking planner",
+    "stage": "proposal-owed",
+    "amount": null,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "fjord",
+   "name": "Siddharth Sethi",
+   "org": "Sahyadri Logistics (freight forwarder)",
+   "type": "Build project",
+   "stage": "Negotiating",
+   "value": "Rs 6.4L pilot, floor Rs 5.2L",
+   "heat": 5,
+   "city": "Pune",
+   "about": "Operations director at a freight forwarder with 140 people. Customers keep phoning to ask where their shipments are.",
+   "wants": [
+    "An assistant that answers shipment status questions from the tracking data",
+    "A pilot with one customer group first",
+    "Answers in the customer's language"
+   ],
+   "theyOwe": [],
+   "upsell": [
+    {
+     "t": "Delay alerts to customers",
+     "w": "Siddharth said proactive messages would cut the status calls in half."
+    },
+    {
+     "t": "Support for the second warehouse",
+     "w": "The pilot covers one site. The other site uses a different system."
+    }
+   ],
+   "prep": [
+    "Send the revised quote with two options before tomorrow",
+    "Confirm the NDA is signed before asking for API access",
+    "Have the pilot success measure written down"
+   ],
+   "first": "Siddharth",
+   "last": "Sethi",
+   "title": "Operations director",
+   "company": "Sahyadri Logistics",
+   "sector": "other",
+   "company_desc": "Freight forwarder with 140 staff and two warehouses.",
+   "size": 140,
+   "rel": "prospect",
+   "deal": {
+    "name": "Sahyadri shipment status assistant (pilot)",
+    "stage": "negotiating",
+    "amount": 640000,
+    "price_floor": 520000,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "brightwell",
+   "name": "Nandini Reddy",
+   "org": "Kaveri Dental Care (4 clinics)",
+   "type": "Build project",
+   "stage": "Follow-ups",
+   "value": "Budget not discussed yet",
+   "heat": 3,
+   "city": "Kochi",
+   "about": "Practice manager for a four clinic dental group. Missed appointments cost them real money every week.",
+   "wants": [
+    "Automatic appointment reminders by text",
+    "A way for patients to confirm or move a slot",
+    "A weekly no-show report per clinic"
+   ],
+   "theyOwe": [
+    "Last quarter's no-show numbers"
+   ],
+   "upsell": [
+    {
+     "t": "No-show analytics dashboard",
+     "w": "Nandini wants to see which clinic and which weekday loses the most slots."
+    }
+   ],
+   "prep": [
+    "Send the two example reminder flows",
+    "Ask for the no-show numbers again",
+    "Get a budget range this time"
+   ],
+   "first": "Nandini",
+   "last": "Reddy",
+   "title": "Practice manager",
+   "company": "Kaveri Dental Care",
+   "sector": "healthcare",
+   "company_desc": "Dental group with four clinics and 22 staff.",
+   "size": 22,
+   "rel": "prospect",
+   "deal": {
+    "name": "Kaveri appointment reminders",
+    "stage": "discovery",
+    "amount": null,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "casaverde",
+   "name": "Ishita Nair",
+   "org": "Rangoli Design Studio (interior design)",
+   "type": "Prospect",
+   "stage": "Waiting on them",
+   "value": "Budget pending",
+   "heat": 2,
+   "city": "Kochi",
+   "about": "Founder of a nine person interior design studio. Interested in a client portal for mood boards and approvals.",
+   "wants": [
+    "A client portal for mood boards and approvals",
+    "Fewer email threads per project"
+   ],
+   "theyOwe": [],
+   "upsell": [],
+   "prep": [
+    "Nudge about the budget decision, it is eight days overdue",
+    "Offer a smaller first version"
+   ],
+   "first": "Ishita",
+   "last": "Nair",
+   "title": "Founder",
+   "company": "Rangoli Design Studio",
+   "sector": "other",
+   "company_desc": "Interior design studio with nine people.",
+   "size": 9,
+   "rel": "prospect",
+   "deal": {
+    "name": "Rangoli client portal",
+    "stage": "lead",
+    "amount": null,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "brandt",
+   "name": "Farhan Qureshi",
+   "org": "Qureshi and Sons Timber (merchant)",
+   "type": "Build project",
+   "stage": "Active",
+   "value": "Rs 3.6L delivered",
+   "heat": 3,
+   "city": "Jaipur",
+   "about": "Second generation timber merchant. The stock and cut list tool went live three weeks ago and the yard staff use it daily.",
+   "wants": [
+    "Stock levels visible to the sales desk",
+    "Cut lists printed for the yard"
+   ],
+   "theyOwe": [],
+   "upsell": [
+    {
+     "t": "Monthly care plan",
+     "w": "Farhan asked who fixes things if the tool breaks on a Saturday."
+    },
+    {
+     "t": "Supplier reorder alerts",
+     "w": "The yard manager reorders from memory today."
+    }
+   ],
+   "prep": [
+    "Check in on the one week of feedback he promised",
+    "Offer the care plan with a clear price"
+   ],
+   "first": "Farhan",
+   "last": "Qureshi",
+   "title": "Managing director",
+   "company": "Qureshi and Sons Timber",
+   "sector": "manufacturing",
+   "company_desc": "Timber merchant with a yard, a sawmill and 28 staff.",
+   "size": 28,
+   "rel": "client",
+   "deal": {
+    "name": "Qureshi stock and cut list tool",
+    "stage": "won",
+    "amount": 360000,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "northgate",
+   "name": "Sneha Joshi",
+   "org": "Banyan Veterinary Group (6 clinics)",
+   "type": "Prospect",
+   "stage": "Proposal sent",
+   "value": "Rs 4.2L quoted",
+   "heat": 4,
+   "city": "Pune",
+   "about": "Operations lead for a six clinic veterinary group. Wants a tool that drafts client messages and discharge notes, with strict data rules.",
+   "wants": [
+    "Draft discharge notes from the vet's dictation",
+    "Client reminders for vaccinations",
+    "Nothing leaves their own cloud account"
+   ],
+   "theyOwe": [],
+   "upsell": [
+    {
+     "t": "Staff training workshop",
+     "w": "Sneha asked how the nurses would learn the tool."
+    }
+   ],
+   "prep": [
+    "Send the data handling one pager, it is a day late",
+    "Ask her to introduce Gaurav from IT",
+    "Have the answer on cloud account setup ready"
+   ],
+   "first": "Sneha",
+   "last": "Joshi",
+   "title": "Operations lead",
+   "company": "Banyan Veterinary Group",
+   "sector": "healthcare",
+   "company_desc": "Group of six veterinary clinics with about 70 staff.",
+   "size": 70,
+   "rel": "prospect",
+   "introduced_by": "kestrel",
+   "deal": {
+    "name": "Banyan discharge notes assistant",
+    "stage": "proposal-sent",
+    "amount": 420000,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "tidewater",
+   "name": "Savio D'Souza",
+   "org": "Palolem Surf School",
+   "type": "Coaching",
+   "stage": "Active, weekly",
+   "value": "Rs 30K a month",
+   "heat": 3,
+   "city": "Goa",
+   "about": "Runs a surf school with two instructors and a summer rush. Hired Rahul for monthly coaching on pricing and packages.",
+   "wants": [
+    "Simpler lesson packages",
+    "A price he is not embarrassed to say out loud"
+   ],
+   "theyOwe": [],
+   "upsell": [],
+   "prep": [
+    "Ask how the new package prices landed with the two customers he tried them on"
+   ],
+   "first": "Savio",
+   "last": "D'Souza",
+   "title": "Owner",
+   "company": "Palolem Surf School",
+   "sector": "other",
+   "company_desc": "Surf school with two instructors and seasonal staff.",
+   "size": 6,
+   "rel": "client",
+   "deal": {
+    "name": "Palolem monthly coaching",
+    "stage": "won",
+    "amount": 90000,
+    "category": "coaching"
+   }
+  },
+  {
+   "id": "cole",
+   "name": "Kavita Bose",
+   "org": "Bose Legal (solo practice)",
+   "type": "User research",
+   "stage": "Peer",
+   "value": "",
+   "heat": 2,
+   "city": "Jaipur",
+   "about": "Solo lawyer who agreed to a user research call about how she keeps track of what she promised clients.",
+   "wants": [
+    "A weekly list of what she owes clients",
+    "Nothing that stores case details"
+   ],
+   "theyOwe": [],
+   "upsell": [],
+   "prep": [],
+   "first": "Kavita",
+   "last": "Bose",
+   "title": "Advocate",
+   "company": "Bose Legal",
+   "sector": "other",
+   "company_desc": "One person law practice.",
+   "size": 1,
+   "rel": "other",
+   "deal": null
+  },
+  {
+   "id": "kestrel",
+   "name": "Dhruv Naidu",
+   "org": "Garuda Drone Surveys",
+   "type": "Partner",
+   "stage": "Active",
+   "value": "",
+   "heat": 3,
+   "city": "Pune",
+   "about": "Runs a drone survey business and refers clients to Rahul when they ask about reports and dashboards. Introduced Banyan.",
+   "wants": [
+    "Automatic survey report drafts",
+    "Someone to hand overflow tool requests to"
+   ],
+   "theyOwe": [
+    "A sample of his survey report"
+   ],
+   "upsell": [],
+   "prep": [
+    "Thank him again for the Banyan intro"
+   ],
+   "first": "Dhruv",
+   "last": "Naidu",
+   "title": "Founder",
+   "company": "Garuda Drone Surveys",
+   "sector": "other",
+   "company_desc": "Drone survey company with four pilots.",
+   "size": 7,
+   "rel": "partner",
+   "deal": null
+  },
+  {
+   "id": "sunrise",
+   "name": "Pooja Chauhan",
+   "org": "Udaan Learning (after school tutoring)",
+   "type": "Prospect",
+   "stage": "New",
+   "value": "Rs 1.5L idea",
+   "heat": 3,
+   "city": "Jaipur",
+   "about": "Runs after school tutoring for 180 pupils. Wants a homework helper that tutors can review before pupils see it.",
+   "wants": [
+    "A homework helper tutors approve first",
+    "A pilot with one class"
+   ],
+   "theyOwe": [
+    "Confirmation of the pilot class size"
+   ],
+   "upsell": [],
+   "prep": [
+    "Send the one page outline",
+    "Ask who signs off on pupil data"
+   ],
+   "first": "Pooja",
+   "last": "Chauhan",
+   "title": "Director",
+   "company": "Udaan Learning",
+   "sector": "education",
+   "company_desc": "After school tutoring centre with 12 tutors.",
+   "size": 14,
+   "rel": "prospect",
+   "deal": {
+    "name": "Udaan homework helper pilot",
+    "stage": "discovery",
+    "amount": 150000,
+    "category": "build-project"
+   }
+  },
+  {
+   "id": "windmill",
+   "name": "Zubin Mistry",
+   "org": "Chakra Cycles (bike shops and a web agency)",
+   "type": "Agency",
+   "stage": "Negotiating",
+   "value": "Rs 2.4L a year retainer",
+   "heat": 3,
+   "city": "Kochi",
+   "about": "Owns two bike shops and a small web agency. Wants to resell Rahul's booking and repair tracking tools under his own brand.",
+   "wants": [
+    "White label repair tracking for bike shops",
+    "A margin he can live with"
+   ],
+   "theyOwe": [],
+   "upsell": [
+    {
+     "t": "Setup fee for each new shop",
+     "w": "Zubin expects to onboard about five shops next year."
+    }
+   ],
+   "prep": [
+    "Agree the reseller margin",
+    "Ask for two shops to start with"
+   ],
+   "first": "Zubin",
+   "last": "de Vries",
+   "title": "Owner",
+   "company": "Chakra Cycles",
+   "sector": "retail",
+   "company_desc": "Two bike shops and a web agency, 11 staff.",
+   "size": 11,
+   "rel": "partner",
+   "deal": {
+    "name": "Chakra reseller retainer",
+    "stage": "negotiating",
+    "amount": 240000,
+    "category": "retainer"
+   }
+  },
+  {
+   "id": "yuki",
+   "name": "Tanvi Banerjee",
+   "org": "Independent consultant",
+   "type": "Peer",
+   "stage": "Peer",
+   "value": "",
+   "heat": 2,
+   "city": "",
+   "about": "Fellow solo consultant. They swap notes on scoping calls and rates every few weeks.",
+   "wants": [
+    "A shared template for scoping calls"
+   ],
+   "theyOwe": [],
+   "upsell": [],
+   "prep": [],
+   "first": "Tanvi",
+   "last": "Banerjee",
+   "title": "Consultant",
+   "company": null,
+   "sector": null,
+   "rel": "peer",
+   "deal": null
+  },
+  {
+   "id": "marchetti",
+   "name": "Simran Ahluwalia",
+   "org": "Ahluwalia Wines (importer)",
+   "type": "Prospect",
+   "stage": "Closed",
+   "value": "Rs 2.5L, passed",
+   "heat": 1,
+   "city": "Jaipur",
+   "about": "Wine importer who wanted a tasting notes assistant for her sales reps. Decided to wait a year.",
+   "wants": [
+    "Tasting notes drafted for the sales reps"
+   ],
+   "theyOwe": [],
+   "upsell": [],
+   "prep": [],
+   "first": "Simran",
+   "last": "Ahluwalia",
+   "title": "Owner",
+   "company": "Ahluwalia Wines",
+   "sector": "retail",
+   "company_desc": "Wine importer with a small sales team.",
+   "size": 8,
+   "rel": "prospect",
+   "deal": {
+    "name": "Ahluwalia tasting notes assistant",
+    "stage": "lost",
+    "amount": 250000,
+    "category": "build-project"
+   }
+  }
+ ],
+ "promises": [
+  {
+   "c": "harbor",
+   "m": "824ea1ae-6e8a-92dc-8909-a4af5cefc1dd",
+   "t": "Send the proposal with scope, timeline and monthly hosting cost",
+   "due": "2026-12-05",
+   "who": "you",
+   "ts": 1519,
+   "q": "I will send you a proposal with the scope, the timeline and what hosting costs each month"
+  },
+  {
+   "c": "harbor",
+   "m": "06da699c-4036-c71b-1e29-ae1bf4b10fc9",
+   "t": "Draft a mock-up of the order screen for the three shops",
+   "due": "2026-12-12",
+   "who": "you",
+   "ts": 1200,
+   "q": "I will mock up the order screen so you can see it on your phone"
+  },
+  {
+   "c": "harbor",
+   "m": "06da699c-4036-c71b-1e29-ae1bf4b10fc9",
+   "t": "Share the list of wholesale accounts",
+   "due": "2026-12-11",
+   "who": "them",
+   "ts": 1328,
+   "q": "I will send you the list of our wholesale accounts tomorrow"
+  },
+  {
+   "c": "fjord",
+   "m": "62a57a55-c8eb-368e-74ec-195e48544fbd",
+   "t": "Send the revised pilot quote with two options",
+   "due": "2026-12-11",
+   "who": "you",
+   "ts": 2157,
+   "q": "I will send a revised quote tomorrow with two options"
+  },
+  {
+   "c": "fjord",
+   "m": "740a6a60-23bd-e684-b1e2-456fd11a3bab",
+   "t": "Send the security questionnaire answers",
+   "due": "2026-12-03",
+   "who": "you",
+   "ts": 1395,
+   "q": "I will fill in the security questionnaire this week",
+   "done": true
+  },
+  {
+   "c": "fjord",
+   "m": "62a57a55-c8eb-368e-74ec-195e48544fbd",
+   "t": "Sign the NDA",
+   "due": "2026-12-12",
+   "who": "them",
+   "ts": 2316,
+   "q": "legal will sign the NDA by Friday"
+  },
+  {
+   "c": "fjord",
+   "m": "62a57a55-c8eb-368e-74ec-195e48544fbd",
+   "t": "Give read access to the tracking API sandbox",
+   "due": "2026-12-15",
+   "who": "them",
+   "ts": 2621,
+   "q": "I will get you read access to the sandbox"
+  },
+  {
+   "c": "brightwell",
+   "m": "08d8452f-d620-28fb-3876-1833a4129a92",
+   "t": "Send two example reminder flows",
+   "due": "2026-12-07",
+   "who": "you",
+   "ts": 1524,
+   "q": "I will send you two example flows"
+  },
+  {
+   "c": "brightwell",
+   "m": "08d8452f-d620-28fb-3876-1833a4129a92",
+   "t": "Share last quarter's no-show numbers",
+   "due": "2026-12-09",
+   "who": "them",
+   "ts": 1712,
+   "q": "I can pull the no-show numbers for last quarter"
+  },
+  {
+   "c": "northgate",
+   "m": "caafcd75-3e5f-2192-878b-a81a0f5c7408",
+   "t": "Send the data handling one pager",
+   "due": "2026-12-09",
+   "who": "you",
+   "ts": 2052,
+   "q": "I will send a one page note on how the data is handled"
+  },
+  {
+   "c": "northgate",
+   "m": "caafcd75-3e5f-2192-878b-a81a0f5c7408",
+   "t": "Introduce Gaurav from IT",
+   "due": "2026-12-08",
+   "who": "them",
+   "ts": 2235,
+   "q": "I will introduce you to Gaurav"
+  },
+  {
+   "c": "sunrise",
+   "m": "5dbba08c-577b-98d2-d37f-c8e62ca8a6a4",
+   "t": "Send a one page outline for the homework helper",
+   "due": "2026-12-14",
+   "who": "you",
+   "ts": 1477,
+   "q": "I will write a one page outline"
+  },
+  {
+   "c": "casaverde",
+   "m": "2f40a72f-9b20-af95-f98f-dd30920f441e",
+   "t": "Confirm the budget after the partners meet",
+   "due": "2026-12-02",
+   "who": "them",
+   "ts": 1189,
+   "q": "I will tell you the budget once the partners have met"
+  },
+  {
+   "c": "brandt",
+   "m": "ddeacdb0-f5f1-7ecf-51e9-c5325f89ee96",
+   "t": "Send feedback after a week of use",
+   "due": "2026-12-12",
+   "who": "them",
+   "ts": 411,
+   "q": "I will write down everything that annoys us after a week"
+  },
+  {
+   "c": "brandt",
+   "m": "ddeacdb0-f5f1-7ecf-51e9-c5325f89ee96",
+   "t": "Record a five minute training video for the yard team",
+   "due": "2026-11-22",
+   "who": "you",
+   "ts": 1088,
+   "q": "I will record a short training video for the yard",
+   "done": true
+  },
+  {
+   "c": "windmill",
+   "m": "981c5569-f601-f4c5-ee6c-21e6506b485c",
+   "t": "Send the reseller margin sheet",
+   "due": "2026-12-01",
+   "who": "you",
+   "ts": 1957,
+   "q": "I will send you the margin sheet",
+   "done": true
+  },
+  {
+   "c": "tidewater",
+   "m": "e4c86aed-7a05-f91f-be53-950a7f9f96d3",
+   "t": "Send the pricing worksheet",
+   "due": "2026-11-20",
+   "who": "you",
+   "ts": 2359,
+   "q": "I will send you the pricing worksheet",
+   "done": true
+  },
+  {
+   "c": "tidewater",
+   "m": "e4c86aed-7a05-f91f-be53-950a7f9f96d3",
+   "t": "Try the new package prices on two customers",
+   "due": "2026-12-06",
+   "who": "them",
+   "ts": 2650,
+   "q": "I will try the new prices on two customers"
+  },
+  {
+   "c": "kestrel",
+   "m": "f13f0340-3dda-f4b7-c871-8813db9a225e",
+   "t": "Send a sample survey report",
+   "due": "2026-11-25",
+   "who": "them",
+   "ts": 1868,
+   "q": "I will send you a sample report"
+  },
+  {
+   "c": "yuki",
+   "m": "fa60da28-ab1c-a9e5-ca0b-9673c831a50e",
+   "t": "Send Tanvi the scoping call template",
+   "due": "2026-11-30",
+   "who": "you",
+   "ts": 1178,
+   "q": "I will send you my scoping call template"
+  },
+  {
+   "c": "cole",
+   "m": "b9fca4e6-2d2e-1ec2-40b7-aeda47610f82",
+   "t": "Send Kavita the notes from the research call",
+   "due": "2026-11-13",
+   "who": "you",
+   "ts": 1543,
+   "q": "I will send you my notes from today",
+   "done": true
+  },
+  {
+   "c": "marchetti",
+   "m": "80c92f5d-096f-9de4-4c74-ceda9d2ef4b7",
+   "t": "Send the invoice for the discovery call",
+   "due": "2026-11-05",
+   "who": "you",
+   "ts": 1640,
+   "q": "I will send the invoice for today",
+   "done": true
+  }
+ ],
+ "events": [
+  {
+   "d": "2026-12-10",
+   "t": "Sahyadri pilot scope call",
+   "c": "fjord"
+  },
+  {
+   "d": "2026-12-12",
+   "t": "Qureshi and Sons one week check-in",
+   "c": "brandt"
+  },
+  {
+   "d": "2026-12-14",
+   "t": "Annapurna bakery visit in Goa",
+   "c": "harbor"
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Banyan decision, around this week",
+   "c": "northgate"
+  }
+ ],
+ "people": [
+  {
+   "id": "you",
+   "n": "You",
+   "g": 0
+  },
+  {
+   "id": "harbor",
+   "n": "Lalitha Iyer",
+   "g": 1
+  },
+  {
+   "id": "fjord",
+   "n": "Siddharth Sethi",
+   "g": 1
+  },
+  {
+   "id": "brightwell",
+   "n": "Nandini Reddy",
+   "g": 1
+  },
+  {
+   "id": "northgate",
+   "n": "Sneha Joshi",
+   "g": 1
+  },
+  {
+   "id": "brandt",
+   "n": "Farhan Qureshi",
+   "g": 1
+  },
+  {
+   "id": "windmill",
+   "n": "Zubin Mistry",
+   "g": 2
+  },
+  {
+   "id": "kestrel",
+   "n": "Dhruv Naidu",
+   "g": 2
+  },
+  {
+   "id": "sunrise",
+   "n": "Pooja Chauhan",
+   "g": 1
+  },
+  {
+   "id": "casaverde",
+   "n": "Ishita Nair",
+   "g": 1
+  },
+  {
+   "id": "tidewater",
+   "n": "Savio D'Souza",
+   "g": 1
+  },
+  {
+   "id": "cole",
+   "n": "Kavita Bose",
+   "g": 3
+  },
+  {
+   "id": "yuki",
+   "n": "Tanvi Banerjee",
+   "g": 3
+  },
+  {
+   "id": "marchetti",
+   "n": "Simran Ahluwalia",
+   "g": 1
+  },
+  {
+   "id": "piet",
+   "n": "Gaurav Pillai",
+   "g": 3
+  },
+  {
+   "id": "mara",
+   "n": "Pallavi Shetty",
+   "g": 3
+  },
+  {
+   "id": "ines",
+   "n": "Sahayak Desk",
+   "g": 3
+  },
+  {
+   "id": "dana",
+   "n": "Lakshmi Rao",
+   "g": 3
+  }
+ ],
+ "edges": [
+  [
+   "you",
+   "harbor",
+   "proposal"
+  ],
+  [
+   "you",
+   "fjord",
+   "quote"
+  ],
+  [
+   "you",
+   "brightwell",
+   "3 calls"
+  ],
+  [
+   "you",
+   "northgate",
+   "proposal"
+  ],
+  [
+   "you",
+   "brandt",
+   "past client"
+  ],
+  [
+   "you",
+   "tidewater",
+   "weekly"
+  ],
+  [
+   "you",
+   "windmill",
+   "partner"
+  ],
+  [
+   "you",
+   "kestrel",
+   "partner"
+  ],
+  [
+   "you",
+   "sunrise",
+   "1 call"
+  ],
+  [
+   "you",
+   "casaverde",
+   "1 call"
+  ],
+  [
+   "you",
+   "yuki",
+   "2 calls"
+  ],
+  [
+   "you",
+   "cole",
+   "1 call"
+  ],
+  [
+   "you",
+   "marchetti",
+   "past prospect"
+  ],
+  [
+   "kestrel",
+   "northgate",
+   "introduced"
+  ],
+  [
+   "northgate",
+   "piet",
+   "you send contact"
+  ],
+  [
+   "mara",
+   "harbor",
+   "introduced"
+  ],
+  [
+   "windmill",
+   "brandt",
+   "past client"
+  ],
+  [
+   "fjord",
+   "ines",
+   "uses"
+  ],
+  [
+   "yuki",
+   "dana",
+   "rate reference"
+  ]
+ ],
+ "scorecards": [
+  {
+   "m": "62a57a55-c8eb-368e-74ec-195e48544fbd",
+   "t": "Sahyadri, pilot pricing",
+   "talk": [
+    [
+     "Siddharth",
+     48
+    ],
+    [
+     "You",
+     52
+    ]
+   ],
+   "mono": 3,
+   "q": 17,
+   "sc": {
+    "Discovery": 8,
+    "Next steps": 9,
+    "Pricing": 8,
+    "Rapport": 8,
+    "Interest": 9
+   },
+   "mo": [
+    [
+     2,
+     2,
+     "interest",
+     "Wants the pilot live before the January peak"
+    ],
+    [
+     9,
+     1,
+     "rapport",
+     "Jokes about the phone calls he fields every morning"
+    ],
+    [
+     16,
+     2,
+     "interest",
+     "Asks for the second warehouse in the same quote"
+    ],
+    [
+     24,
+     0,
+     "hesitation",
+     "Worried the assistant will give a wrong delivery date"
+    ],
+    [
+     31,
+     1,
+     "commitment",
+     "Agrees to a pilot with one customer group"
+    ],
+    [
+     38,
+     -1,
+     "objection",
+     "Rs 6.4L is above what he can sign without the board"
+    ],
+    [
+     44,
+     2,
+     "commitment",
+     "Asks for two quote options and signs the NDA this week"
+    ]
+   ],
+   "hes": [
+    "A wrong delivery date reaching a customer",
+    "Spending above the sign off limit"
+   ],
+   "coach": [
+    "Strong call: a price was named and a dated next step was agreed.",
+    "Write the pilot success measure into the quote so the board sees it.",
+    "Offer the smaller option first, then the full one."
+   ],
+   "c": "fjord",
+   "min": 52
+  },
+  {
+   "m": "06da699c-4036-c71b-1e29-ae1bf4b10fc9",
+   "t": "Annapurna, ordering tool scope",
+   "talk": [
+    [
+     "Lalitha",
+     61
+    ],
+    [
+     "You",
+     39
+    ]
+   ],
+   "mono": 2,
+   "q": 14,
+   "sc": {
+    "Discovery": 8,
+    "Next steps": 6,
+    "Pricing": 3,
+    "Rapport": 9,
+    "Interest": 9
+   },
+   "mo": [
+    [
+     1,
+     2,
+     "interest",
+     "Has already tried a generic ordering app and hated it"
+    ],
+    [
+     6,
+     1,
+     "rapport",
+     "Shares how her grandfather wrote the first order sheet"
+    ],
+    [
+     12,
+     1,
+     "interest",
+     "Wholesale cafes should reorder from their phone"
+    ],
+    [
+     20,
+     0,
+     "confusion",
+     "Unsure whether prices belong on the order screen"
+    ],
+    [
+     27,
+     -1,
+     "hesitation",
+     "Staff are nervous about a new screen at 5 in the morning"
+    ],
+    [
+     35,
+     2,
+     "commitment",
+     "Wants a shop visit to see the early shift"
+    ],
+    [
+     41,
+     0,
+     "hesitation",
+     "Still no number on the table"
+    ]
+   ],
+   "hes": [
+    "Early shift staff not coping with a new screen",
+    "Cost of hosting each month"
+   ],
+   "coach": [
+    "Ask for a budget range: 45 minutes passed without a number.",
+    "Send the promised proposal before the next call.",
+    "Put the shop visit date in the calendar before hanging up."
+   ],
+   "c": "harbor",
+   "min": 45
+  },
+  {
+   "m": "08d8452f-d620-28fb-3876-1833a4129a92",
+   "t": "Kaveri Dental Care, appointment reminders",
+   "talk": [
+    [
+     "Nandini",
+     55
+    ],
+    [
+     "You",
+     45
+    ]
+   ],
+   "mono": 4,
+   "q": 19,
+   "sc": {
+    "Discovery": 7,
+    "Next steps": 5,
+    "Pricing": 2,
+    "Rapport": 7,
+    "Interest": 7
+   },
+   "mo": [
+    [
+     3,
+     1,
+     "interest",
+     "Missed slots cost about one chair day a week"
+    ],
+    [
+     10,
+     1,
+     "rapport",
+     "Likes that patients can answer with a single word"
+    ],
+    [
+     18,
+     0,
+     "confusion",
+     "Not sure who owns the patient phone list"
+    ],
+    [
+     27,
+     -1,
+     "hesitation",
+     "Last vendor locked them in for two years"
+    ],
+    [
+     36,
+     1,
+     "commitment",
+     "Will pull the no-show numbers"
+    ],
+    [
+     44,
+     0,
+     "hesitation",
+     "No decision maker named beyond Nandini"
+    ]
+   ],
+   "hes": [
+    "Long contracts after a bad vendor experience",
+    "Patient data leaving the clinics"
+   ],
+   "coach": [
+    "Ask who else signs: Nandini is not the only decision maker.",
+    "Name a price range early so she can judge fit.",
+    "Fix a date for the next call."
+   ],
+   "c": "brightwell",
+   "min": 47
+  },
+  {
+   "m": "caafcd75-3e5f-2192-878b-a81a0f5c7408",
+   "t": "Banyan Vets, discharge notes",
+   "talk": [
+    [
+     "Sneha",
+     44
+    ],
+    [
+     "You",
+     56
+    ]
+   ],
+   "mono": 5,
+   "q": 21,
+   "sc": {
+    "Discovery": 8,
+    "Next steps": 7,
+    "Pricing": 6,
+    "Rapport": 7,
+    "Interest": 8
+   },
+   "mo": [
+    [
+     4,
+     2,
+     "interest",
+     "Vets lose an hour a day to notes"
+    ],
+    [
+     14,
+     1,
+     "rapport",
+     "Trusts Dhruv, who made the introduction"
+    ],
+    [
+     23,
+     0,
+     "hesitation",
+     "Nothing may leave their own cloud account"
+    ],
+    [
+     34,
+     1,
+     "commitment",
+     "Asks for a written proposal"
+    ],
+    [
+     41,
+     0,
+     "pricing",
+     "Rs 4.2L quoted, no reaction yet"
+    ],
+    [
+     50,
+     1,
+     "commitment",
+     "Will bring in Gaurav from IT"
+    ]
+   ],
+   "hes": [
+    "Data leaving their own cloud account",
+    "Whether nurses will adopt it"
+   ],
+   "coach": [
+    "You talked 56 percent: leave more room for Sneha after a price.",
+    "Get the IT lead on the next call.",
+    "Send the data handling note while the call is fresh."
+   ],
+   "c": "northgate",
+   "min": 55
+  },
+  {
+   "m": "e4c86aed-7a05-f91f-be53-950a7f9f96d3",
+   "t": "Palolem, pricing session",
+   "talk": [
+    [
+     "Savio",
+     58
+    ],
+    [
+     "You",
+     42
+    ]
+   ],
+   "mono": 3,
+   "q": 20,
+   "sc": {
+    "Discovery": 8,
+    "Next steps": 8,
+    "Pricing": 7,
+    "Rapport": 9,
+    "Interest": 8
+   },
+   "mo": [
+    [
+     5,
+     1,
+     "rapport",
+     "Admits he undercharges beginners"
+    ],
+    [
+     15,
+     2,
+     "interest",
+     "Likes the three package idea"
+    ],
+    [
+     28,
+     0,
+     "hesitation",
+     "Scared of saying the new price out loud"
+    ],
+    [
+     40,
+     2,
+     "commitment",
+     "Will try the prices on two customers"
+    ]
+   ],
+   "hes": [
+    "Saying a higher price to regulars"
+   ],
+   "coach": [
+    "Practise the price sentence together before the next call.",
+    "Ask for the two customers' reactions in writing."
+   ],
+   "c": "tidewater",
+   "min": 50
+  },
+  {
+   "m": "740a6a60-23bd-e684-b1e2-456fd11a3bab",
+   "t": "Sahyadri, first call",
+   "talk": [
+    [
+     "Siddharth",
+     62
+    ],
+    [
+     "You",
+     38
+    ]
+   ],
+   "mono": 3,
+   "q": 12,
+   "sc": {
+    "Discovery": 8,
+    "Next steps": 7,
+    "Pricing": 4,
+    "Rapport": 7,
+    "Interest": 8
+   },
+   "mo": [
+    [
+     3,
+     2,
+     "interest",
+     "Forty status calls a day on busy mornings"
+    ],
+    [
+     14,
+     1,
+     "rapport",
+     "Shared a story about a lost pallet"
+    ],
+    [
+     25,
+     0,
+     "hesitation",
+     "Security questionnaire from the board"
+    ],
+    [
+     34,
+     1,
+     "commitment",
+     "Agrees to a second call on pilot scope"
+    ]
+   ],
+   "hes": [
+    "Security review by the board"
+   ],
+   "coach": [
+    "Mention a rough price range earlier.",
+    "Offer to fill in the security questionnaire up front."
+   ],
+   "c": "fjord",
+   "min": 40
+  }
+ ],
+ "owner": {
+  "first_name": "Rahul",
+  "last_name": "Deshmukh",
+  "email": "rahul@demo.local",
+  "wispr_account_name": "Rahul"
+ },
+ "extraPeople": {
+  "piet": {
+   "first": "Gaurav",
+   "last": "Pillai",
+   "title": "IT lead",
+   "rel": "other"
+  },
+  "mara": {
+   "first": "Pallavi",
+   "last": "Shetty",
+   "title": "Community organiser",
+   "rel": "peer"
+  },
+  "ines": {
+   "first": "Sahayak Desk",
+   "last": "",
+   "title": "AI helpdesk product",
+   "rel": "vendor"
+  },
+  "dana": {
+   "first": "Lakshmi",
+   "last": "Rao",
+   "title": "Programme manager",
+   "rel": "team"
+  }
+ },
+ "folders": [
+  {
+   "name": "Active builds",
+   "color": "#3f7f5a",
+   "clients": [
+    "harbor",
+    "fjord",
+    "brightwell",
+    "brandt",
+    "northgate"
+   ]
+  },
+  {
+   "name": "Partners and peers",
+   "color": "#64748b",
+   "clients": [
+    "windmill",
+    "kestrel",
+    "yuki",
+    "cole"
+   ]
+  },
+  {
+   "name": "Coaching",
+   "color": "#b7791f",
+   "clients": [
+    "tidewater"
+   ]
+  }
+ ]
+}
