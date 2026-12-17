@@ -110,6 +110,14 @@ if ($PortsPrefix -or $ProjectId) {
 }
 
 Say '5/9 Starting the local database (first run downloads Docker images, a few minutes)'
+# supabase/config.toml points at signing_keys.json, which is a secret and not in git. Make one on first run.
+$KeysFile = Join-Path $Dir 'supabase\signing_keys.json'
+if (-not (Test-Path $KeysFile)) {
+  Write-Utf8 $KeysFile "[]`n"   # the CLI refuses to write the file unless it already exists
+  & npx.cmd supabase gen signing-key --algorithm ES256
+  if ($LASTEXITCODE -ne 0) { Remove-Item $KeysFile -ErrorAction SilentlyContinue; Die 'Could not generate supabase\signing_keys.json' }
+  Lock-File $KeysFile
+}
 if ($env:SUPABASE_EXCLUDE) { & npx.cmd supabase start -x $env:SUPABASE_EXCLUDE } else { & npx.cmd supabase start }
 if ($LASTEXITCODE -ne 0) { Die 'npx supabase start failed. Is Docker Desktop running?' }
 Say '6/9 Applying migrations'

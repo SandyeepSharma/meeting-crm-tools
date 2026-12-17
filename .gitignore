@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.run/
+.env*.local
+supabase/signing_keys.json
+supabase/.temp/
+supabase/.branches/
+test-results/
+playwright-report/
