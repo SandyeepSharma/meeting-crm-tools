@@ -104,6 +104,12 @@ if [ -n "$PREFIX" ] || [ -n "$PROJECT_ID" ]; then
 fi
 
 say "5/9 Starting the local database (first run downloads Docker images, a few minutes)"
+# supabase/config.toml points at signing_keys.json, which is a secret and not in git. Make one on first run.
+if [ ! -f supabase/signing_keys.json ]; then
+  echo "[]" > supabase/signing_keys.json   # the CLI refuses to write the file unless it already exists
+  npx supabase gen signing-key --algorithm ES256 || { rm -f supabase/signing_keys.json; die "Could not generate supabase/signing_keys.json"; }
+  chmod 600 supabase/signing_keys.json
+fi
 npx supabase start ${SUPABASE_EXCLUDE:+-x "$SUPABASE_EXCLUDE"}
 say "6/9 Applying migrations"
 npx supabase migration up --local 2>&1 | tail -3 || true

@@ -17,6 +17,7 @@
     "auto:install": "node --experimental-strip-types --no-warnings scripts/auto/install.ts",
     "auto:uninstall": "node --experimental-strip-types --no-warnings scripts/auto/install.ts --uninstall",
     "auto": "node --experimental-strip-types --no-warnings scripts/auto/auto.ts",
+    "password:set": "node --experimental-strip-types --no-warnings scripts/set-password.ts",
     "preview": "vite preview",
     "lint:apply": "eslint **/*.{mjs,ts,tsx} --fix",
     "lint": "eslint **/*.{mjs,ts,tsx} --max-warnings 0",
