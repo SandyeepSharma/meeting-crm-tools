@@ -44,7 +44,8 @@ function Lock-File([string]$Path) {
 Say '1/9 Checking requirements'
 if (-not (Has 'git')) { Die 'git is missing. Install Git for Windows: winget install Git.Git' }
 if (-not (Has 'node')) { Die 'Node 22+ is missing. Install it: winget install OpenJS.NodeJS.LTS' }
-$NodeMajor = [int](& node -p 'process.versions.node.split(".")[0]')
+# Parse `node -v` in PowerShell: Windows PowerShell 5.1 strips inner double quotes from native arguments, which broke node -p '...split(".")...'
+$NodeMajor = 0; if ((& node -v) -match '^v(\d+)\.') { $NodeMajor = [int]$Matches[1] }
 if ($NodeMajor -lt 22) { Die "Node $NodeMajor found, need 22 or newer (node --experimental-strip-types is used)." }
 if (-not (Has 'docker')) { Die 'Docker is missing. Install Docker Desktop: winget install Docker.DockerDesktop' }
 if (-not (Test-Ok 'docker' @('info'))) { Die 'Docker is installed but not running. Start Docker Desktop and wait until it says it is running.' }
@@ -94,7 +95,9 @@ if (-not $Email) { Die 'An email is required.' }
 $First = ($Name -split ' ', 2)[0]
 $Last = if ($Name -ne $First) { ($Name -split ' ', 2)[1] } else { '' }
 $WisprName = Ask $WisprName 'What does Wispr Flow call you in transcripts (your speaker name)?' $First
-$Password = (& node -e 'process.stdout.write(require("crypto").randomBytes(12).toString("base64url"))')
+# Generated in .NET, not node -e, for the same quoting reason: 12 random bytes as base64url (16 chars)
+$pwBytes = New-Object byte[] 12; [System.Security.Cryptography.RandomNumberGenerator]::Create().GetBytes($pwBytes)
+$Password = [Convert]::ToBase64String($pwBytes).TrimEnd('=').Replace('+', '-').Replace('/', '_')
 
 if ($PortsPrefix -or $ProjectId) {
   Say 'Using a separate Supabase stack'
